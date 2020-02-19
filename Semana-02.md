@@ -1,3 +1,4 @@
+# 18/02/2020
 # Actividades:
 * Pasa un compañero a repasar lo que vimos la semana pasada.
 * Tareas: 1.Como se manejan las llamadas recursivas en el stack 2. Diferencia entre malloc y calloc
