@@ -63,6 +63,55 @@
 * Se especifica el tipo de dato para saber el espacio al que se va a apuntar.
 * _&_ : Asignar el valor a un puntero.
 * _*_ : Obtener el valor de un puntero.
+
+# 20/02/20
+# Actividades:
+* Realizamos varios ejercicios de punteros en parejas
+
 * Es importante inicializar siempre los punteros.
+* Si se Dereferencia un puntero en NULL da un error en runtime.
 * Dereferenciar un puntero: Obtener el valor al que apunta.
+
+## Realizamos una actividad en parejas para comentar que imprime el siguiente código:
+
+`int data = 55;
+int* dataPtr = &data;
+printf(data);
+printf(dataPtr);
+printf(*dataPtr)`
+
+* Imprimió lo siguiente:
+1. 55
+2. Dirección 
+3. 55
+
+## Sharing en punteros.
+* Cuando más de un puntero apunta a la misma data.
+* Puede ser Shallow Copy o Deep Copy.
+
+**Shallow Copy:**
+El segundo puntero copia la dirección a la que apunta el primer puntero, por lo que los dos apuntan al mismo espacio de memoria.(por referencia)
+
+**Deep Copy:**
+El segundo puntero copia la data a la que apuntaba el primer puntero, puede ser Memcpy o Strcpy.(por valor)
+
+## Paso de parámetros:
+**Por valor:** Pasa en sí el valor.
+
+**Por referencia:** Pasa la referencia del valor.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
