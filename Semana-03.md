@@ -13,6 +13,6 @@
 ### Garbage collector:
 **Fase de marcado:** Marca las celdas utilizadas.
 
-**Fase de reclamo:** Las que no se marcaron se pueden utilizar.
+**Fase de reclamo:** Las que no se marcaron se pueden utilizar.Hace un proceso de desfragmentacion.
 
 * Nos asignan la tarea de investigar para que sirve el operador "->"
