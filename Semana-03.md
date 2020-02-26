@@ -3,6 +3,7 @@
 * Realizamos un test vocacional
 
 **malloc:** pido memoria y cuantos integers quiero reservar y me devuelve un puntero o un NULL si no lo pudo reservar
+
 **free:** le paso un puntero y me libera el espacio donde esta el puntero.
 
 **Callee:** Recibe la referencia.
