@@ -1,2 +1,2 @@
 # 3/3/2020
-s
+# Patrones de diseno:
