@@ -54,3 +54,40 @@ _Consecuencias:_
 1. Elimina el acoplamiento.
 2. Permite distribuir responsabilidad entre los objetos.
 3. Existe la posibilidad de que una solicitud no sea atendida.
+
+# 5/3/2020
+## Calidad en el software
+
+* QA, QC y Testing
+* QA y QC son los dos importantes. 
+
+### Quality Assurance
+
+Actividades diseñadas para asegurar que el **proceso** de desarrollo o de mantenimiento es adecuado y tiene como objetivo garantizar que se cumplan los objetivos del sistema.
+
+->Auditorías
+
+### Quality Control
+
+Conjunto de actividades diseñadas para evaluar el **producto** que se está diseñando.
+
+->Testing
+
+
+### Testing
+
+Una de las actividades de QC
+
+* Estándares de calidad
+* Requerimientos funcionales: Qué debe hacer el sistema
+* No funcionales: Cómo debe hacerlo
+
+**ISO/IEC 9126-1 Software Quality**
+
+Define atributos internos y externos
+
+Funcionalidad, confiabilidad, usabilidad, eficiencia, manteneabilidad y portabilidad.
+
+Internos: son relacionados con la estructura y atributos estáticos.
+
+Externos: Cómo el sistema debe comportarse ante ciertas circunstancias.
