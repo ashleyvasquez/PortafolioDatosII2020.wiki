@@ -81,6 +81,20 @@ Una de las actividades de QC
 * Estándares de calidad
 * Requerimientos funcionales: Qué debe hacer el sistema
 * No funcionales: Cómo debe hacerlo
+* Test Driven Design: Casos de prueba 
+* Testing de caja negra: Se hace probando con inputs y outputs.
+* Testing de caja blanca: Se enfoca en ejecutar la mayoría del código para probar los flujos del programa.
+* Tipos de prueba: Instalación. compatibilidad, aceptacion, Alpha, Beta, Funcional, accesibilidad.
+* Niveles a los que se puede aplicar testing: unit testing, integration testing, system testing.
+* Unit testing: Solo en testing de caja blanca, es un método que invoca otras clases de código.
+_Design smells_
+* Rigidez: Difícil de hacer cambios.
+* Fragilidad: Al hacer cambios el programa se rompe en varias partes.
+* Inmovilidad: Difícil de obtener módulos individuales.
+* Complejidad innecesaria.
+* Repetición innecesaria.
+* Opacidad: Código muy difícil de entender.
+
 
 **ISO/IEC 9126-1 Software Quality**
 
