@@ -25,7 +25,7 @@ _Aplica cuando":_
 **Adapter:**
 Dos clases u objetos incompatibles puedan trabajar juntos.
 
-## Behavioral Patterns
+## De comportamiento
 **Observer**
 
 Ejemplo del libro en la biblioteca.
