@@ -87,7 +87,10 @@ Una de las actividades de QC
 * Tipos de prueba: Instalación. compatibilidad, aceptacion, Alpha, Beta, Funcional, accesibilidad.
 * Niveles a los que se puede aplicar testing: unit testing, integration testing, system testing.
 * Unit testing: Solo en testing de caja blanca, es un método que invoca otras clases de código.
-_Design smells_
+
+
+**Design smells**
+
 * Rigidez: Difícil de hacer cambios.
 * Fragilidad: Al hacer cambios el programa se rompe en varias partes.
 * Inmovilidad: Difícil de obtener módulos individuales.
