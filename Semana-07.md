@@ -1,7 +1,7 @@
 # Actividades
 * Realizamos el Quiz 5
 ### A*
-Preciso, rápidp, muy utilizado en video juegos, extremadamente configurable.
+Preciso, rápido, muy utilizado en video juegos, extremadamente configurable.
 
 **F = G + H**
 
@@ -12,6 +12,3 @@ Preciso, rápidp, muy utilizado en video juegos, extremadamente configurable.
 **Métodos para calcular H:** 
 1. Distancia de Euclidean
 2. Manhattan Distance 
-
-* Hicimos una actividad para activarnos
-* Hicimos una actividad para practicar A*
